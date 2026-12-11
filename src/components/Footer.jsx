@@ -76,6 +76,23 @@ export default function Footer() {
         </div>
       </div>
 
+      <div className="container footer__legal">
+        <p>
+          <strong>ELLEV MOBILITY LTDA</strong> · CNPJ 39.352.967/0001-78
+        </p>
+        <p>
+          R. Alberto Magno, 1008, Loja 401 · Montese · Fortaleza/CE · CEP 60410-225
+        </p>
+        <p>
+          Telefone: <a href="tel:+5585981882082">(85) 98188-2082</a> ·{' '}
+          <a href="mailto:ecomerceellevmobility@gmail.com">ecomerceellevmobility@gmail.com</a>
+        </p>
+        <p>Ellev Mobility e Ellev Consórcios são marcas da Ellev Mobility LTDA.</p>
+        <p>
+          <Link to="/privacidade">Política de Privacidade</Link>
+        </p>
+      </div>
+
       <div className="container footer__bottom">
         <span>Desenvolvido por: Yelsek Creative</span>
       </div>

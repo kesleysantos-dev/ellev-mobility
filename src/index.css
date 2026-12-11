@@ -1630,6 +1630,30 @@ a.product-section__label:hover {
   gap: 8px;
 }
 
+.footer__legal {
+  margin-top: 56px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  text-align: center;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text-on-dark-muted);
+}
+
+.footer__legal p {
+  margin: 0 0 4px;
+}
+
+.footer__legal strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+.footer__legal a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .footer__bottom {
   display: flex;
   justify-content: center;

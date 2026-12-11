@@ -13,6 +13,7 @@ import PosVendaPage from './pages/PosVendaPage'
 import ComprarPage from './pages/ComprarPage'
 import ObrigadoPage from './pages/ObrigadoPage'
 import CategoryProductPage from './pages/CategoryProductPage'
+import PrivacidadePage from './pages/PrivacidadePage'
 
 export default function App() {
   return (
@@ -31,6 +32,7 @@ export default function App() {
           <Route path="/comprar" element={<ComprarPage />} />
           <Route path="/obrigado" element={<ObrigadoPage />} />
           <Route path="/moto/:slug" element={<CategoryProductPage />} />
+          <Route path="/privacidade" element={<PrivacidadePage />} />
         </Routes>
       </main>
       <Footer />
